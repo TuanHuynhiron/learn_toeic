@@ -2,4 +2,4 @@
 
 - Cấu trúc 1: S + V + O
 - Cấu trúc 2: It takes + sb + time + to V
-- opligate + O + to + V0
+- obligate + O + to + V0
