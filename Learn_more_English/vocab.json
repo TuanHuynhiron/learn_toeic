@@ -1204,5 +1204,14 @@
     "level": 1,
     "wrong_count": 0,
     "created_at": "2026-12-24 10:02:00"
+  },
+  {
+    "id": 1798081334302,
+    "english": "obligate",
+    "vietnamese": "bắt buộc, ép buộc",
+    "type": "v",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-24 10:02:13"
   }
 ]
