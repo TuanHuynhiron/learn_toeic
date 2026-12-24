@@ -32,7 +32,7 @@ def save_vocab(data):
 
 
 def detect_word_type(word):
-    \"\"\"Đoán từ loại dựa trên hậu tố tiếng Anh\"\"\"
+    """Đoán từ loại dựa trên hậu tố tiếng Anh"""
     w = word.lower().strip()
     if w.endswith(('tion', 'sion', 'ment', 'ness', 'ity', 'ance', 'ence', 'ship', 'dom')):
         return 'Danh từ (n)'
@@ -46,7 +46,7 @@ def detect_word_type(word):
 
 
 def refine_grammar_meaning(word, text):
-    \"\"\"Chuẩn hóa ngữ pháp cho nghĩa tiếng Việt (Ví dụ đuôi -tion -> Sự ...)\"\"\"
+    """Chuẩn hóa ngữ pháp cho nghĩa tiếng Việt (Ví dụ đuôi -tion -> Sự ...)"""
     if not text:
         return text
     w_lower = word.lower().strip()
@@ -61,7 +61,7 @@ def refine_grammar_meaning(word, text):
 
 
 def read_vocab():
-    \"\"\"Đọc file từ vựng và tự động bổ sung trường còn thiếu\"\"\"
+    """Đọc file từ vựng và tự động bổ sung trường còn thiếu"""
     try:
         with open(FILE_PATH, "r", encoding="utf-8") as f:
             data = json.load(f)
