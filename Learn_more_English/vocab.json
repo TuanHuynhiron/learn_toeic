@@ -1177,5 +1177,14 @@
     "level": 2,
     "wrong_count": 0,
     "created_at": "2026-12-24 09:24:18"
+  },
+  {
+    "id": 1798081018875,
+    "english": "abide by",
+    "vietnamese": "tuân theo, chấp hành",
+    "type": "v",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-24 09:56:58"
   }
 ]
