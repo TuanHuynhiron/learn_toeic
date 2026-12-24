@@ -1222,5 +1222,14 @@
     "level": 1,
     "wrong_count": 0,
     "created_at": "2026-12-24 10:03:00"
+  },
+  {
+    "id": 1798081408538,
+    "english": "verbal",
+    "vietnamese": "phiên bản",
+    "type": "Tính từ (adj)",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-24 10:03:28"
   }
 ]
