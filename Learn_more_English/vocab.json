@@ -1195,5 +1195,14 @@
     "level": 1,
     "wrong_count": 0,
     "created_at": "2026-12-24 09:59:41"
+  },
+  {
+    "id": 1798081320769,
+    "english": "provision",
+    "vietnamese": "điều khoản",
+    "type": "n",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-24 10:02:00"
   }
 ]
