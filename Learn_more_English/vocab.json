@@ -1240,5 +1240,14 @@
     "level": 1,
     "wrong_count": 0,
     "created_at": "2026-12-25 22:39:44"
+  },
+  {
+    "id": 1798213188539,
+    "english": "compare",
+    "vietnamese": "so sánh",
+    "type": "v",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-25 22:39:48"
   }
 ]
