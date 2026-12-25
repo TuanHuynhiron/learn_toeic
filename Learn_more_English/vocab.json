@@ -1258,5 +1258,14 @@
     "level": 1,
     "wrong_count": 0,
     "created_at": "2026-12-25 22:40:02"
+  },
+  {
+    "id": 1798213205822,
+    "english": "convince",
+    "vietnamese": "thuyết phục",
+    "type": "v",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-25 22:40:04"
   }
 ]
