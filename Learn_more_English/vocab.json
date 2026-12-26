@@ -1312,5 +1312,14 @@
     "level": 1,
     "wrong_count": 0,
     "created_at": "2026-12-27 03:19:42"
+  },
+  {
+    "id": 1798316387320,
+    "english": "expiration",
+    "vietnamese": "sự hết hạn",
+    "type": "n",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-27 03:19:46"
   }
 ]
