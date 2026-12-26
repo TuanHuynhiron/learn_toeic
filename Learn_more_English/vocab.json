@@ -1330,5 +1330,14 @@
     "level": 1,
     "wrong_count": 0,
     "created_at": "2026-12-27 03:20:01"
+  },
+  {
+    "id": 1798316435370,
+    "english": "polite",
+    "vietnamese": "lịch sự",
+    "type": "Từ vựng",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-27 03:20:35"
   }
 ]
