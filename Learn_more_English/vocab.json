@@ -1285,5 +1285,14 @@
     "level": 1,
     "wrong_count": 0,
     "created_at": "2026-12-25 22:44:58"
+  },
+  {
+    "id": 1798316372833,
+    "english": "characteristic",
+    "vietnamese": "đặc điểm",
+    "type": "n",
+    "level": 1,
+    "wrong_count": 0,
+    "created_at": "2026-12-27 03:19:32"
   }
 ]
